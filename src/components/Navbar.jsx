@@ -15,8 +15,8 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-white text-white z-50">
-      <div className="p-2 lg:px-12 text-sm lg:text-[1rem] flex items-center justify-between bg-black container mx-auto">
+    <nav className="fixed top-0 left-0 w-full bg-black text-white z-50">
+      <div className="p-2 lg:px-12 text-sm lg:text-[1rem] flex items-center justify-between container mx-auto">
         {/* Logo → Link to Home */}
         <Link to="/" className="flex items-center justify-center text-sm">
           <div className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center font-bold">
