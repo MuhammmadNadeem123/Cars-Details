@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Exterior",
+    "title": "HAUTE ON THE INSIDE",
+    "description": "This car will never cramp your style because it has all it takes to make every drive a TLC session. And one look at its plush, luxurious interiors you'll know it's gram worthy.",
+    "image": "/image-4.png",
+    "features": [
+      { "img": "/image-3.png", "text": "2-Door and 4-Seater" },
+      { "img": "/image-4.png", "text": "Leather covered Steering Wheel" },
+      { "img": "/image-5.png", "text": "Fabric Seat Upholstery" },
+      { "img": "/image-6.png", "text": "10.25\" Integrated Floating Widescreen" }
+    ]
+  },
+  {
+    "name": "Interior",
+    "title": "SAFETY FIRST",
+    "description": "Advanced safety features ensure every drive is worry-free for you and your family.",
+    "image": "/image-16.png",
+    "features": [
+      { "img": "/image-42.png", "text": "6 Airbags Protection" },
+      { "img": "/image-43.png", "text": "ABS with EBD" },
+      { "img": "/image-44.png", "text": "Electronic Stability Control" },
+      { "img": "/image-45.png", "text": "Hill Hold Assist" }
+    ]
+  },
+   {
+    "name": "Smart",
+    "title": "STYLISH EXTERIOR",
+    "description": "Bold design that makes heads turn wherever you go.",
+    "image": "/image-12.png",
+    "features": [
+      { "img": "/image-25.png", "text": "LED DRLs" },
+      { "img": "/image-24.png", "text": "Diamond Cut Alloy Wheels" },
+      { "img": "/image-12.png", "text": "Sporty Grille" },
+      { "img": "/image-23.png", "text": "Sunroof" }
+    ]
+  },
+  {
+    "name": "Safety",
+    "title": "STYLISH EXTERIOR",
+    "description": "Bold design that makes heads turn wherever you go.",
+    "image": "/image-2.png",
+    "features": [
+      { "img": "/image-26.png", "text": "LED DRLs" },
+      { "img": "/image-27.png", "text": "Diamond Cut Alloy Wheels" },
+      { "img": "/image-2.png", "text": "Sporty Grille" },
+      { "img": "/image-28.png", "text": "Sunroof" }
+    ]
+  },
+   {
+    "name": "ADAS",
+    "title": "STYLISH EXTERIOR",
+    "description": "Bold design that makes heads turn wherever you go.",
+    "image": "/image-17.png",
+    "features": [
+      { "img": "/image-29.png", "text": "LED DRLs" },
+      { "img": "/image-30.png", "text": "Diamond Cut Alloy Wheels" },
+      { "img": "/image-31.png", "text": "Sporty Grille" },
+      { "img": "/image-32.png", "text": "Sunroof" }
+    ]
+  }
+  
+]
